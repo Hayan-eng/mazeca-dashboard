@@ -1,0 +1,22 @@
+# 🎵 Mazeca Dashboard
+
+Music analytics dashboard for listening history data.
+
+## Features 
+- General statistics (plays, minutes, daily average)
+- Rankings with time filters (4 weeks / 6 months / 1 year / all time)
+- Artist deep-dive statistics
+
+## Tech Stack
+- React + Vite
+- Chart.js + react-chartjs-2
+- Bootstrap 5
+
+## Run Locally
+
+npm install
+npm run dev
+
+## Login
+Username: hayan  
+Password: hayan

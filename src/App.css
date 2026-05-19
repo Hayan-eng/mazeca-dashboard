@@ -1,0 +1,25 @@
+.sidebar-col {
+  background-color: #212529;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar .nav-link.active {
+  background-color: #1db954;
+  color: white !important;
+  border-radius: 8px;
+}
+
+.main-content {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
